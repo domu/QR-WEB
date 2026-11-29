@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+qr_codes.sqlite3
+.streamlit/secrets.toml
